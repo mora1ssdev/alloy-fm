@@ -1,0 +1,22 @@
+[package]
+name = "alloy-fm"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal file manager for Linux/Wayland"
+
+[dependencies]
+async-channel = "2.5.0"
+gtk = { package = "gtk4", version = "0.11.5", features = ["v4_20"] }
+resvg = { version = "0.51.0", default-features = false }
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+
+[dev-dependencies]
+tempfile = "3.27.0"

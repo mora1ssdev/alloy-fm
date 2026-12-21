@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Alloy
+GenericName=File Manager
+Comment=Minimal file manager for Wayland
+Exec=alloy-fm %U
+Icon=org.alloyfm.Alloy
+Terminal=false
+Categories=Utility;FileManager;
+Keywords=files;folders;manager;browse;
+MimeType=inode/directory;
+StartupNotify=true
+StartupWMClass=org.alloyfm.Alloy
