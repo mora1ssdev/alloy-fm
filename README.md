@@ -55,6 +55,10 @@ PREFIX=/usr/local sudo ./install.sh    # system-wide install
 
 The script installs the binary, the `.desktop` file and the icon.
 
+Prebuilt Linux tarballs are published on GitHub Releases. `scripts/package.sh`
+builds the archive and its `SHA256SUMS` locally; the Nebula installer consumes
+that release.
+
 ## Make it the default file manager
 
 Hyprland has no default-app setting of its own; it uses the XDG defaults:
